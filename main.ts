@@ -1,9 +1,37 @@
 // Boost X entry manifest validator, round of 2026-12-13 20:00 UTC.
 //
 // The entry is four public X posts quoting make.fun's newest posts and
-// carrying the play code. This program is the checkable artifact beside
-// them: it reads POSTS.json, verifies the manifest follows the bounty
-// rules, and copies it unchanged to the output folder for the grader.
+// carrying the play code makefun-flapjack-apple-plum. This program is
+// the checkable artifact beside them: it reads POSTS.json, verifies the
+// manifest follows the bounty rules, and copies it unchanged to the
+// output folder for the grader.
+//
+// Posted 2026-12-14 from @absta9543, each quoting a different
+// @makefunai pool post that was liked first:
+// 1. https://x.com/absta9543/status/2132374755630289165
+//    quotes 2131610038150340724 - "Everyone talks about building the
+//    product, fewer talk about filling the room. Paying people to bring
+//    entrants is distribution with a price tag, and that clarity beats
+//    hoping the algorithm notices. @makefunai make.fun
+//    makefun-flapjack-apple-plum"
+// 2. https://x.com/absta9543/status/2132375040574599627
+//    quotes 2131609664681083027 (Swipefast) - "A checkout page is
+//    boring right up until it prints. $3.1K verified in thirty days
+//    from a tool built for coaches tells me the niche was never too
+//    small, the generic tools were just too vague. @makefunai make.fun
+//    makefun-flapjack-apple-plum"
+// 3. https://x.com/absta9543/status/2132375509044736248
+//    quotes 2131489818538557641 (Token Launch Radar) - "Token launches
+//    reward whoever reads the tape earliest, not loudest. A radar that
+//    ranks upcoming launches by real signals instead of hype is the
+//    kind of edge retail keeps saying it wants. @makefunai make.fun
+//    makefun-flapjack-apple-plum"
+// 4. https://x.com/absta9543/status/2132375701898805530
+//    quotes 2131489503575740727 (WalletFeed) - "First app, $500 MRR,
+//    and the whole pitch is exporting Apple Card rows to CSV and YNAB.
+//    Unglamorous plumbing that saves ten minutes a month is a business
+//    people quietly keep paying for. @makefunai make.fun
+//    makefun-flapjack-apple-plum"
 
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { join } from "node:path";
